@@ -360,8 +360,8 @@ fn boot_now(again: bool) -> Answer<Boot> {
     })
 }
 
-const UI_LANGUAGES: [&str; 13] = [
-    "en", "es", "fr", "pt", "ru", "de", "ro", "ar", "it", "tr", "pl", "zh", "ja",
+const UI_LANGUAGES: [&str; 14] = [
+    "en", "es", "fr", "pt", "ru", "de", "ro", "ar", "it", "tr", "pl", "zh", "ja", "vi",
 ];
 
 fn ui_language(locale: &str) -> Option<&'static str> {

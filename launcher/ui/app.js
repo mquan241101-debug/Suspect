@@ -11,7 +11,7 @@ const $ = (id) => document.getElementById(id);
 const languageNames = {
   en: 'English', es: 'Español', fr: 'Français', pt: 'Português (Brasil)', ru: 'Русский',
   de: 'Deutsch', ro: 'Română', ar: 'العربية', it: 'Italiano', tr: 'Türkçe',
-  pl: 'Polski', zh: '简体中文', ja: '日本語',
+  pl: 'Polski', zh: '简体中文', ja: '日本語', vi: 'Tiếng Việt',
 };
 let lang;
 function applyLanguage(locale) {
