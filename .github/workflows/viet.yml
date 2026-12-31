@@ -1,0 +1,16 @@
+name: viet
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          rustup toolchain install 1.98.1
+          $env:RUSTUP_TOOLCHAIN = '1.98.1'
+          ./scripts/build-launcher.ps1
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suspect-viet
+          path: dist/launcher
